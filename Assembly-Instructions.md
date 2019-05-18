@@ -25,6 +25,6 @@ To solder the pins, please use the [pin holder](https://github.com/PO-MIDI-Adapt
 
 # Step 7 : Add the USB host adapter to the Teensy 3.6 board, and plug the Teensy into the POMA
 The 4 pins on the USB host adapter should fit into the top 4 holes of the Teensy 3.6 
-![](https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/assembly/9.jpg)
+![](https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/assembly/9.JPG)
 
-![](https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/assembly/8.jpg)
+![](https://raw.githubusercontent.com/PO-MIDI-Adapter/midi-adapter-hardware/master/photos/assembly/8.JPG)
