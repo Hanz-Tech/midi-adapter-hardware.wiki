@@ -1,3 +1,5 @@
+Checkout the bom.csv file to see which component goes where
+
 # Step 1 : Solder the Pogo pins
 ### If you bought the board from [Tindie](https://www.tindie.com/products/bobthesheep/pocket-operator-midi-adapter/), skip this step
 
